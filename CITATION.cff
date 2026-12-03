@@ -7,7 +7,7 @@ abstract: >-
   VOSI, VODataService, VOResource, TAPRegExt, and VORegistry, to support the
   development of IVOA-compliant services and clients.
 type: software
-version: 0.5.3
+version: 0.5.5
 date-released: 2026-04-22
 license: MIT
 repository-code: "https://github.com/spacetelescope/vo-models"
